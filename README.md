@@ -127,48 +127,48 @@ The lab is currently **open to Full Stack opportunities** — no hazmat suit req
 <table>
   <tr>
     <td align="center" width="50%">
-      <img width="220" alt="Cat staring" src="https://media1.tenor.com/m/Aig6cEyDGycAAAAd/cat.gif" /><br>
+      <img width="220" alt="Cat staring" src=".github/cats/GIF-Cat.gif" /><br>
       <b>Chief Executive Cat</b><br>
       <sub>Approves every PR. Has never read one.</sub>
     </td>
     <td align="center" width="50%">
-      <img width="220" alt="Happy cat dancing" src="https://media.tenor.com/BCQJFkjyNYwAAAAi/%D1%85%D0%B0%D0%BF%D0%BF%D0%B8-happy-cat.gif" /><br>
+      <img width="220" alt="Happy cat dancing" src=".github/cats/GIF-Happy_Cat.gif" /><br>
       <b>Head of QA</b><br>
       <sub>When the build passes on the first try.</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img width="220" alt="Disappointed cat" src="https://media1.tenor.com/m/Rzo7BOywIeEAAAAC/cat-disappointed-disappointed.gif" /><br>
+      <img width="220" alt="Disappointed cat" src=".github/cats/GIF-Cat_Desaponted.gif" /><br>
       <b>Senior Code Reviewer</b><br>
       <sub>Reading my commit message: <code>fix final FINAL v2</code>.</sub>
     </td>
     <td align="center">
-      <img width="220" alt="Cat in water" src="https://media1.tenor.com/m/OPG42VTMUrYAAAAC/water-cat.gif" /><br>
+      <img width="220" alt="Cat in water" src=".github/cats/GIF-Water.gif" /><br>
       <b>Liquid Cooling Specialist</b><br>
       <sub>Keeps the servers at 22 °C. Methods under investigation.</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img width="220" alt="Scuba cat" src="https://media1.tenor.com/m/LjwBOfvg4r4AAAAd/scuba-scuba-cat.gif" /><br>
+      <img width="220" alt="Scuba cat" src=".github/cats/GIF-Scuba.gif" /><br>
       <b>Legacy Code Diver</b><br>
       <sub>Went into the 2019 codebase. Still hasn't surfaced.</sub>
     </td>
     <td align="center">
-      <img width="220" alt="Cats fighting" src="https://media1.tenor.com/m/HEyVmj42ndQAAAAC/cat-cat-fight.gif" /><br>
+      <img width="220" alt="Cats fighting" src=".github/cats/GIF-Cat-Fight.gif" /><br>
       <b>Merge Conflict Resolution Team</b><br>
       <sub>Both branches are right. Both branches will lose.</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img width="220" alt="Cheshire cat" src="https://media1.tenor.com/m/CpxGZfS5yykAAAAC/alice-in-wonderland-cat.gif" /><br>
+      <img width="220" alt="Cheshire cat" src=".github/cats/GIF-Alice_In_Wonderland.gif" /><br>
       <b>Heisenbug</b><br>
       <sub>Shows up in production. Vanishes the moment you open the debugger.</sub>
     </td>
     <td align="center">
-      <img width="220" alt="Cat riding a robot vacuum" src="https://media1.tenor.com/m/wnh85fvO2GoAAAAC/cat-vacuum.gif" /><br>
+      <img width="220" alt="Cat riding a robot vacuum" src=".github/cats/GIF-Cat_Vacuum.gif" /><br>
       <b>Garbage Collector</b><br>
       <sub>Runs whenever it feels like it. Nobody knows the algorithm.</sub>
     </td>
